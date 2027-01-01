@@ -20,12 +20,17 @@ Character reference sheet included for archival reference; no reuse license is s
 
 ![Scary Jerry spins, kicks with his blue boot and returns to guard](references/spinning-back-kick.webp)
 
-**[Download Scary Jerry — animated model and Blender project (ZIP, 46.6 MiB)](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/download/rigged-models-v4/ScaryJerry-rigged.zip)**
+**[Download Scary Jerry — both models and Blender project (ZIP, 75.7 MiB)](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/releases/download/scary-jerry-review-28b27489/ScaryJerry-rigged.zip)**
 
-Open `ScaryJerry.blend` in Blender 4.5 LTS and press Space to play **Spinning Back Kick**. The ZIP includes a slow-motion replay, close-ups of the collar, sample dialogue and lip-sync timing.
+- **For games**, import `ScaryJerry.glb` (39,925 triangles). The dressed model keeps the visible bones at the neck and cuffs and omits the skeleton hidden by the outfit.
+- **For new costumes**, start with `ScaryJerry-Skeleton.glb` (36,602 triangles). The full skeleton has a black outline from skull to toes.
 
-For games, import `ScaryJerry.glb` with embedded textures and ten animation clips. Select `Idle` to start at rest. The new 127-joint rig uses different bone names from the earlier 49-bone Mixamo rig, so older animations need retargeting.
+Both counts include outlines. Both models share a 127-joint rig and ten animation clips. Each GLB embeds its own textures. Select `Idle` for a resting pose. Animations made for the older 49-bone Mixamo rig need retargeting.
 
-Animated rig, Blender project and sample dialogue contributed by [Lokee86](https://github.com/Lokee86). [Browse the model release](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v4). The earlier 49-bone rig without animations stays available in [rigged-models-v2](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2).
+[![Dressed Jerry, the bones that remain when the costume fades, and the separate full skeleton](references/costume-cutaway.png)](references/costume-cutaway.png)
+
+Open `ScaryJerry.blend` in Blender 4.5 LTS and press Space to play **Spinning Back Kick**. Switch scenes to see the same motion on the bare skeleton. If your importer loads every scene, use the single-model Blender files in `game-only/`. The ZIP also includes a side-by-side video, sample dialogue and lip-sync timing.
+
+Models, rig, animation and sample dialogue contributed by [Lokee86](https://github.com/Lokee86). Earlier versions remain available in [rigged-models-v4](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v4) (original animated model) and [rigged-models-v2](https://github.com/123mikeyd/Nous_Research_Cinematic_Universe/releases/tag/rigged-models-v2) (49-bone rig).
 
 [Credits](../../CREDITS.md)
