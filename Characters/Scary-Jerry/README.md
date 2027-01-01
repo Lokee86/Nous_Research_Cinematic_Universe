@@ -20,7 +20,7 @@ Character reference sheet included for archival reference; no reuse license is s
 
 ![Scary Jerry spins, kicks with his blue boot and returns to guard](references/spinning-back-kick.webp)
 
-**[Download Scary Jerry — both models and Blender project (ZIP, 75.7 MiB)](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/releases/download/scary-jerry-review-28b27489/ScaryJerry-rigged.zip)**
+**[Download Scary Jerry — both models and Blender project (ZIP, 75.7 MiB)](https://github.com/Lokee86/Nous_Research_Cinematic_Universe/raw/bb981e71377769d454c2e583c6aaeb469a30eca0/ScaryJerry-rigged.zip)**
 
 - **For games**, import `ScaryJerry.glb` (39,925 triangles). The dressed model keeps the visible bones at the neck and cuffs and omits the skeleton hidden by the outfit.
 - **For new costumes**, start with `ScaryJerry-Skeleton.glb` (36,602 triangles). The full skeleton has a black outline from skull to toes.
